@@ -1,0 +1,123 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Record until I press Enter",
+      "args": [
+        "${workspaceFolder}/record_mic.py"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "focus": true,
+        "reveal": "always"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe"
+    },
+    {
+      "label": "Transcribe latest recording",
+      "args": [
+        "${workspaceFolder}/transcribe_english.py"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "focus": true,
+        "reveal": "always"
+      },
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe"
+    },
+    {
+      "type": "process",
+      "label": "Enable VoxLocal recording shortcut",
+      "args": [
+        "${workspaceFolder}/record_shortcut.py"
+      ],
+      "presentation": {
+        "panel": "dedicated",
+        "focus": true,
+        "reveal": "always"
+      },
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "problemMatcher": []
+    },
+    {
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "focus": true
+      },
+      "args": [
+        "${workspaceFolder}/notepad_dictation.py"
+      ],
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "type": "process",
+      "label": "Dictate into Notepad"
+    },
+    {
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+      },
+      "args": [
+        "${workspaceFolder}/show_context.py"
+      ],
+      "label": "Show active app",
+      "problemMatcher": [],
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe"
+    },
+    {
+      "label": "Transcribe latest recording (Whisper Medium)",
+      "args": [
+        "${workspaceFolder}/transcribe_english.py"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "focus": true,
+        "reveal": "always"
+      },
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "options": {
+        "env": {
+          "VOXLOCAL_MODEL": "medium"
+        }
+      }
+    },
+    {
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "focus": true
+      },
+      "args": [
+        "${workspaceFolder}/notepad_dictation.py"
+      ],
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "type": "process",
+      "label": "Dictate into Notepad (Whisper Medium)",
+      "options": {
+        "env": {
+          "VOXLOCAL_MODEL": "medium"
+        }
+      }
+    },
+    {
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "label": "Open VoxLocal preview",
+      "args": [
+        "${workspaceFolder}/launch_voxlocal.py"
+      ],
+      "type": "process",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Python environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node dependencies
+tools/local-asr/node_modules/
+
+# Local models & precompiled binaries (downloaded during setup)
+models/
+tools/whisper-b5907/
+
+# Personal recordings, history, preferences & logs
+recordings/
+backups/
+history.sqlite3
+preferences.json
+preferences.tmp
+speech-errors.log
+*.log
+*.wav
+*.partial

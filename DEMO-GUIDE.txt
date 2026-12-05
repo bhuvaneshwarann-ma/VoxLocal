@@ -1,0 +1,48 @@
+VoxLocal demo on this laptop
+
+1. Double-click Start VoxLocal.cmd.
+2. Click Record. Wait for Speak now. Speak, then click Stop.
+3. Review the transcript while local grammar processing finishes.
+4. Copy the result. Restore original transcript reverses automatic grammar edits.
+5. Select a wrong word and click Redo selection to dictate a replacement.
+6. To demonstrate typing in Notepad, run Notepad Dictation.cmd.
+   Close any earlier Ctrl+Alt+R task first.
+   Click inside a blank Notepad document.
+   Ctrl+Alt+R starts recording. Wait for the tone, speak, then press it again.
+   Leave the cursor in place while transcription runs.
+   Ctrl+C in the dictation terminal turns off the shortcut.
+
+Offline check
+Disconnect Wi-Fi and Ethernet, close and reopen VoxLocal, and record a new
+sentence. Verify both transcription and automatic grammar processing.
+Save a screen recording of your actual demonstration as a backup.
+
+Architecture
+Microphone -> local WAV -> 16 kHz conversion -> Whisper Small English via
+Transformers.js -> weekday correction -> optional Qwen grammar cleanup through
+local Ollama -> editable preview and clipboard.
+The separate Notepad shortcut uses Whisper and weekday cleanup, then checks
+the target window and cursor before insertion. Qwen cleanup is in the preview.
+Existing app detection reads the foreground Windows process.
+
+Current limits
+This installation is configured for this laptop and includes a local Python
+environment, Node.js dependencies and downloaded model files.
+A standalone EXE and installation on another computer have not been verified.
+Current recognition is English. Audio recordings are saved under recordings.
+Review dates, numbers and names after transcription and grammar processing.
+Voice-driven application actions are not implemented.
+
+Suggested 3-minute demo
+0:00 Explain offline Windows dictation and show disconnected network.
+0:30 Record a fresh sentence in VoxLocal and show the transcript.
+1:15 Show grammar cleanup and restore the original.
+1:45 Show selection correction or edit a word directly.
+2:15 Demonstrate the shortcut in Notepad.
+2:45 Explain the local models and the remaining limitations.
+
+Before submission
+Check the official hackathon requirements and submission format.
+Use measured timings from your actual demonstration.
+Describe the application as an offline prototype.
+Exclude personal recordings and credentials from any public source upload.

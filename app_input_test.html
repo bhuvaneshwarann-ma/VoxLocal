@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>VoxLocal input check</title>
+<style>
+body{font:18px system-ui;background:#faf9f6;color:#242520;max-width:700px;margin:60px auto;padding:24px}
+textarea,input,[contenteditable]{box-sizing:border-box;display:block;width:100%;padding:16px;border:1px solid #ccc;border-radius:10px;background:white;font:inherit;margin:12px 0 30px}
+textarea{height:140px} [contenteditable]{min-height:80px}p{color:#666}
+</style>
+<h1>Try VoxLocal in your browser</h1>
+<p>Record and review a sentence in VoxLocal. Click a field below, then press Ctrl + Alt + V. This page stays on your laptop.</p>
+<label>Single line<input aria-label="Single line test"></label>
+<label>Multiple lines<textarea aria-label="Multiple lines test"></textarea></label>
+<label>Rich text<div contenteditable="true" role="textbox" aria-label="Rich text test"></div></label>
+</html>
